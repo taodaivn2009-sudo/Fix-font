@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "btw-vn-font-fix",
+  "version": "${version}",
+  "name": "BTW VN Font Fix",
+  "description": "Client-side Legacy Fabric 1.6.4 fix that restores Vietnamese Unicode font rendering automatically on startup for Better Than Wolves CE 3.1.1.",
+  "authors": [
+    "BTW VN Font Fix"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "mixins": [
+    "btw-vn-font-fix.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.6.4",
+    "java": ">=17"
+  }
+}

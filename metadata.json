@@ -1,0 +1,6 @@
+{
+  "name": "BTW VN Font Fix (Legacy Fabric 1.6.4)",
+  "description": "Client-side Legacy Fabric 1.6.4 Mixin mod fixing Vietnamese Unicode font rendering on startup in Better Than Wolves CE 3.1.1.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
